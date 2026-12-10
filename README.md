@@ -31,10 +31,10 @@ Requirements: Ubuntu / Linux, Python 3.12 and higher tested (lower python3 versi
 Actions: 
 1.) unzip file
 2.) open terminal
-3.) cd into extracted SECOND file folder
+3.) cd into the extracted or SECOND file folder of the extracted one (depends on your unzip program)
 4.) make install.sh and play.sh executable through command: 
     chmod +x install.sh
-    chmod +x install.sh
+    chmod +x play.sh
 5.) execute: ./install.sh to install game and all its requirements
 6.) execute: ./play.sh to start and play the game 
 
