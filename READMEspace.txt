@@ -1,0 +1,132 @@
+				  GALACTIC CHESS III (LITE Version) — Ultimate Cinematic Edition
+
+					The five principles of a Jedi Chess Master:	
+						- Patience: Never rush a move.
+						- Awareness: Observe the entire battlefield.
+						- Foresight: Think several moves ahead.
+						- Discipline: Learn from every defeat.
+						- Wisdom: Know when to attack and when to defend.
+
+THE AUTHOR OF THIS PROGRAM ACCEPTS NO GUARANTEE OR
+LIABILITY FOR THE ACCURACY OF THE CONTENT AND ANY PERSONAL
+INJURY OR PROPERTY DAMAGE RESULTING FROM
+THE PROGRAM AND IMPLEMENTATION OF ITS FUNCTIONS !!!
+
+				     BUT AS THE LIfE SAYS : " NO RISK NO FUN ! "
+
+Built for UBUNTU and other LINUX OS SYSTEMS (eventually it works for windows too, see below)
+
+INSTALLATION: 
+
+Requirements: Ubuntu / Linux, Python 3.12 and higher tested (lower python3 versions might work too), 
+              Panda3D, python-chess, Stockfish
+              (You can download from the internet the Ubuntu.iso Image-File for free
+              and install it as a standalone or alongside OS with free support and updates
+              for years as long as you choose a LTS version of Ubuntu.
+              Desktop-; or Server Version is your choice)
+             
+             YOU HAVE TO BE ONLINE ONLY WHILE INSTALLING THE GAME !
+             
+             
+Actions: 
+1.) unzip file
+2.) open terminal
+3.) cd into the SECOND extracted file folder
+4.) make install.sh and play.sh executable through command: 
+    chmod +x install.sh
+    chmod +x install.sh
+5.) execute: ./install.sh to install game and all its requirements
+6.) execute: ./play.sh to start and play the game 
+
+If you have all python3 requirements (see above) already installed on your OS:
+python3 galactic_chess.py 
+command to start the game from cml inside the extracted folder works also, 
+eventually on windows too (not tested).
+
+
+						MANUAL OF THE GAME
+
+Piece-Controls: click on figure-square and target-square to move the figure 
+		or 
+	        click and drag from figure-square to target-square 
+
+Board-Controls:mouse wheel or equivalent command to zoom (see manual of your PC, Laptop or Notebook)
+	       or use the Zoom +/- Buttons on the right side-bar,
+	       middle tap-click and drag to move board,   
+	       right tab-click and drag to tilt 
+	       arrows left/right rotate, 
+	       Home key or equivalent key combination  
+	       (see manual of your PC, Laptop or Notebook)
+	       to reset the boards position to start up position
+
+BUTTONS RIGHT SIDE-BAR : 
+
+Stockfish v (by default): choose your opponent
+POP-UP MENU: Stockfish, AI, 2 Players
+
+Easy v (by default): choose your playing level
+POP-UP MENU: Easy, Medium, Hard
+
+Queen v (by default): choose your exchange figure
+POP-UP MENU:Queen, Rook, Bishop, Knight
+
+Cinematic v (by default): choose your Fps (Picture Frames per Second) for Display performance
+POP-UP MENU: Fast, Cinematic, Ultra
+(Graphics profiles change particle density, fog and antialiasing request; automatic
+fallback after sustained low FPS. No guaranteed FPS or resolution changes.)
+
+Jedi v (by default): choose in what way the chess engine should play against you 
+                     e.g. Rebel plays unpredictable without a habit to be recognized 
+POP-UP MENU: Jedi , Sith, Commander, Rebel
+
+NEW : start a New Chess Game
+
+Undo : undo as much moves as you click on this button until the start of the game 
+
+Pause: pause the game
+
+Save PGN: save the actual chess game
+
+Flip : flips the board (turns the opposite players side to you)
+
+Analyse: requests a one-second Stockfish analysis of your actual chess game situation
+
+Zoom + : enlarge the board and pieces
+
+Zoom - : decrease the board and pieces
+
+Unlimited v (by default) : choose your playing time
+POP-UP MENU: Unlimited, 5 min, 10 min, 15 min, 20 min, 30 min
+
+HINTS (by default on) : let you give clues and help by the chess engine
+                       (press H or click HINTS ON/OFF to toggle green legal destination squares immediately. 
+                       The selected square remains cyan; move validation is unchanged.)
+
+OFFER DRAW : offer your opponent the draw
+            (D or OFFER DRAW. Two-player confirmation; computer uses built-in positional evaluation 
+            (including Stockfish mode).Clocks pause during confirmation. New or Undo clears draw.)
+
+
+
+
+TIMER DISPLAY: upper-left corner
+R = Rebels, E = Empire; > marks the side to move. 
+Clocks start automatically, stop during animations, videos and Pause. Undo restores the recorded pre-move times and pauses play. GARDE means the side-to-move queen is attacked (CHECK takes priority). Timeout stops play; New restarts.
+
+
+							THE BEST
+
+						The chess game is for free !
+
+If you want to extend, exchange or reduce its features or change the configuration just load the galactic_chess.py file
+up to your AI and ask for doing it.
+
+For example: Hello. Imagine you would be a professional programmer, could you extend the uploaded program file
+             to warn me if time is running out soon.......please ?
+OR 
+             
+Open the galactic_chess.py file in your editor and do it yourself ;-) 
+
+PS: Even if something does not work, just upload it to your AI and ask her e.g to match the program better for
+    your hardware ! OR.... ;-)
+
