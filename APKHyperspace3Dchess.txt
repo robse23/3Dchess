@@ -1,0 +1,104 @@
+				      HYPERSPACE 3D Chess — Ultimate Cinematic Edition
+
+					The five principles of a Jedi Chess Master:	
+						- Patience: Never rush a move.
+						- Awareness: Observe the entire battlefield.
+						- Foresight: Think several moves ahead.
+						- Discipline: Learn from every defeat.
+						- Wisdom: Know when to attack and when to defend.
+
+May your knights be fearless, your bishops wise, your rooks powerful, your queen victorious and your king protected forever.
+				and the Force be with you to accomplish your chess mission !
+
+
+THE AUTHOR OF THIS APP ACCEPTS NO GUARANTEE OR
+LIABILITY FOR THE ACCURACY OF THE CONTENT AND ANY PERSONAL
+INJURY OR PROPERTY DAMAGE RESULTING FROM
+THE APP AND IMPLEMENTATION OF ITS FUNCTIONS !!!
+
+					BUT AS THE LIFE SAYS : " NO RISK NO FUN ! "
+					
+					INSTALLATION
+					
+Download the Hyperspace3Dchess.apk file and install the file with your Mobile or Tablet Android Installer-APP !
+Tap the APP-Icon (looks like the Hyperspace3Dchess.png image ) to start !
+					
+	
+
+
+				
+					MANUAL OF THE GAME
+
+Piece-Controls: tap on figure-square and target-square to move the figure 
+		or 
+	        tap and drag from figure-square to target-square 
+
+Board-Controls:swipe the finger left or right to the board to tilt the board.
+	       use the Zoom +/- Buttons on the right side-bar,
+	       tap Reset Board Button
+	       to reset the boards position to start up position
+
+BUTTONS RIGHT SIDE-BAR : 
+
+Stockfish  (by default): choose your opponent
+POP-UP MENU: Stockfish, AI, 2 Players
+
+Easy v (by default): choose your playing level
+POP-UP MENU: Easy, Medium, Hard
+
+Queen v (by default): choose your exchange figure
+POP-UP MENU:Queen, Rook, Bishop, Knight
+
+Board  (HYPERSPACE by default): choose your environment, Hyperspace or Space 
+
+Cinematic v (by default): choose your Fps (Picture Frames per Second) for Display performance
+POP-UP MENU: Fast, Cinematic, Ultra
+(Graphics profiles change particle density, fog and antialiasing request; automatic
+fallback after sustained low FPS. No guaranteed FPS or resolution changes.)
+
+Jedi v (by default): choose in what way the chess engine should play against you 
+                     e.g. Rebel plays unpredictable without a habit to be recognized 
+POP-UP MENU: Jedi , Sith, Commander, Rebel
+
+NEW : start a New Chess Game
+
+Undo : undo as much moves as you click on this button until the start of the game 
+
+Pause: pause the game
+
+Save PGN: save the actual chess game
+
+Load PGN: open a saved game
+
+Flip : flips the board (turns the opposite players side to you)
+
+Analyse: requests a one-second Android or AI analysis of your actual chess game situation
+
+Zoom + : enlarge the board and pieces
+
+Zoom - : decrease the board and pieces
+
+Unlimited v (by default) : choose your playing time
+POP-UP MENU: Unlimited, 5 min, 10 min, 15 min, 20 min, 30 min
+
+HINTS (by default on) : will give you hints where to be allowed to go
+                       (press H or click HINTS ON/OFF to toggle green legal destination squares immediately. 
+                       The selected square remains cyan; move validation is unchanged.)
+
+OFFER DRAW : offer your opponent the draw
+            (D or OFFER DRAW. Two-player confirmation; computer uses built-in positional evaluation 
+            (including Stockfish mode).Clocks pause during confirmation. New or Undo clears draw.)
+
+
+Music (click on click off etc.): background music whilst playing
+
+ADD MUSIC : add your background music for playing from your PC
+
+
+TIMER DISPLAY: upper-left corner
+R = Rebels, E = Empire; > marks the side to move. 
+Clocks start automatically, stop during animations, videos and Pause. Undo restores the recorded pre-move times and pauses play. GARDE means the side-to-move queen is attacked (CHECK takes priority). Timeout stops play; New restarts.
+
+EXIT GAME : QUIT the game and CLOSE the window
+
+
