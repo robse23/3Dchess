@@ -20,6 +20,12 @@ THE APP AND IMPLEMENTATION OF ITS FUNCTIONS !!!
 					
 					INSTALLATION
 					
+	  DOWNLOAD: go to www.github.com/robse23/3Dchess, click left side robse23/3Dchess, click the file you want to download 
+          then click the upper right three point button, then Download ! Best to download and open the chess-program.png
+          image first to see how the chess game looks like (screenshot with one of the pop up menu buttons clicked) 
+          so you won't download and install "The cat in the bag ! :-) "
+
+					
 Download the Hyperspace3Dchess.apk file and install the file with your Mobile or Tablet Android Installer-APP !
 Tap the APP-Icon (looks like the Hyperspace3Dchess.png image ) to start !
 					
@@ -40,8 +46,10 @@ Board-Controls:swipe the finger left or right to the board to tilt the board.
 
 BUTTONS RIGHT SIDE-BAR : 
 
-Stockfish  (by default): choose your opponent
-POP-UP MENU: Stockfish, AI, 2 Players
+Stockfish  (set by default but not available only at the PC version): choose your opponent
+POP-UP MENU: Stockfish, AI, 2 Players 
+(but only AI and 2 Players available, Stockfish is only at the PC version available because the PC version is in Python 
+(.py files) programmed and apps for Tablets and Mobiles are (.apk files) in JAVA programmed) 
 
 Easy v (by default): choose your playing level
 POP-UP MENU: Easy, Medium, Hard
@@ -66,13 +74,13 @@ Undo : undo as much moves as you click on this button until the start of the gam
 
 Pause: pause the game
 
-Save PGN: save the actual chess game
+Save PGN: save the actual chess game status
 
-Load PGN: open a saved game
+Load PGN: open a saved chess game
 
-Flip : flips the board (turns the opposite players side to you)
+Flip : flips the board (turns the opposite players side to you, but you can only play with the yellow pieces against AI)
 
-Analyse: requests a one-second Android or AI analysis of your actual chess game situation
+Analyse: requests a one-second Android or AI analysis of your actual chess game situation and gives you a hint)
 
 Zoom + : enlarge the board and pieces
 
@@ -85,14 +93,14 @@ HINTS (by default on) : will give you hints where to be allowed to go
                        (press H or click HINTS ON/OFF to toggle green legal destination squares immediately. 
                        The selected square remains cyan; move validation is unchanged.)
 
-OFFER DRAW : offer your opponent the draw
+OFFER DRAW : offer your opponent the draw (AI will agree or decline it)
             (D or OFFER DRAW. Two-player confirmation; computer uses built-in positional evaluation 
             (including Stockfish mode).Clocks pause during confirmation. New or Undo clears draw.)
 
 
-Music (click on click off etc.): background music whilst playing
+Music ("No" no music loaded,  click "on" click "off" etc.): background music whilst playing
 
-ADD MUSIC : add your background music for playing from your PC
+ADD MUSIC : add your background music for playing from your Tablet or Handy
 
 
 TIMER DISPLAY: upper-left corner
