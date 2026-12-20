@@ -1,0 +1,126 @@
+				      HYPERSPACE 3D Chess — Ultimate Cinematic Edition
+				 (It is the light Mobile-; and Tablet APP-Version of the PC program)
+
+					The five principles of a Jedi Chess Master:	
+						- Patience: Never rush a move.
+						- Awareness: Observe the entire battlefield.
+						- Foresight: Think several moves ahead.
+						- Discipline: Learn from every defeat.
+						- Wisdom: Know when to attack and when to defend.
+
+May your knights be fearless, your bishops wise, your rooks powerful, your queen victorious and your king protected forever.
+				and the Force be with you to accomplish your chess mission !
+
+
+THE AUTHOR OF THIS APP ACCEPTS NO GUARANTEE OR
+LIABILITY FOR THE ACCURACY OF THE CONTENT AND ANY PERSONAL
+INJURY OR PROPERTY DAMAGE RESULTING FROM
+THE APP AND IMPLEMENTATION OF ITS FUNCTIONS !!!
+
+					BUT AS THE LIFE SAYS : " NO RISK NO FUN ! "
+					
+					INSTALLATION
+					
+	  DOWNLOAD: go to www.github.com/robse23/3Dchess, click left side robse23/3Dchess, click the file you want to download 
+          then click the upper right three point button, then Download ! Best to download and open the APKHyperspace3Dchess.jpeg
+          image first to see how the chess game looks like so you won't download and install "The cat in the bag ! :-) "
+
+					
+Download the Hyperspace3Dchess.apk file and install the file with your Mobile or Tablet Android Installer-APP !
+Tap the APP-Icon (looks like the APKHyperspace3Dchess.png image ) to start !
+					
+	
+
+
+				
+					MANUAL OF THE GAME
+
+Piece-Controls: tap on figure-square and target-square to move the figure 
+		or 
+	        tap and drag from figure-square to target-square 
+
+Board-Controls:swipe the finger left or right to the board to tilt and/or rotate the board.
+	       use "the Zoom +/-" Buttons on the right side-bar,
+	       tap "Reset Board" Button to reset the boards position to start up position (not the pieces)
+
+TIMER DISPLAY: upper-left corner
+R = Rebels, E = Empire; 
+Clocks start automatically unless Unlimited is choosen , stop by clicking the "Pause" button restart by clicking "Resume" button. 
+Undo restores the recorded pre-move times and pause the game. Restart by clicking "Resume" button.
+Informations shown in Dark Blue below the Timer Display:
+e.g who's turn is it, GARDE means the side-to-move queen is attacked (CHECK takes priority),
+draw accepted or declined by AI or if your human opponent has clicked ok or cancel 
+
+
+BUTTONS RIGHT SIDE-BAR : 
+
+AI (set by default): choose your opponent
+POP-UP MENU: AI, 2 Players 
+Yellow always begins, AI is always Blue !
+
+Easy v (by default): choose your playing level
+POP-UP MENU: Easy, Medium, Hard
+
+Queen v (by default): choose your exchange figure
+POP-UP MENU:Queen, Rook, Bishop, Knight
+
+Board  (HYPERSPACE by default): choose your environment, Hyperspace or Space even during a game (pieces stay on their positions)
+
+Cinematic v (by default): choose your Fps (Picture Frames per Second) for Display performance
+POP-UP MENU: Fast, Cinematic, Ultra
+(Graphics profiles change particle density, fog and antialiasing request automatically
+fallback after sustained low FPS. No guaranteed FPS or resolution changes.Depends on your Tablet or Mobile)
+
+Jedi v (by default): choose in what way the AI chess engine should play against you 
+                     e.g. Rebel plays unpredictable without a habit to be recognized 
+POP-UP MENU: Jedi , Sith, Commander, Rebel
+
+NEW : start a New Chess Game
+
+Undo : undo the last move or as much moves as you like, including the one of your opponent, according to your clicks
+       on this button until back to the start position of the game 
+
+Pause: will pause the game and change the button label to Resume !
+
+Resume: Continue the game after pausing it or loading a saved chess game status!
+
+Save PGN: save the actual chess game status (the clock is still running, if  not unlimited, whilst saving a game status)
+          whilst the game continues ! You can pause whilst saving the game by clicking Pause before.
+
+Load PGN: open a saved chess game status (after loading a game the clock is on halt, if  not unlimited , and the game paused,
+          to continue to play you have to click the Resume button)
+
+Flip : flips the board (turns the opposite players side to you, but you can only play with the yellow pieces against AI)
+
+Analyse: requests a one-second AI analysis of your actual chess game situation and gives you a hint which piece to move.
+         It's the piece on the cyan square which you should move !
+
+Zoom + : enlarge the board and pieces
+
+Zoom - : decrease the board and pieces
+
+Unlimited v (by default) : choose your playing time, if you change the time during a game will start a new game !
+POP-UP MENU: Unlimited, 5 min, 10 min, 15 min, 20 min, 30 min
+
+HINTS (by default on) : will give you hints where to be allowed to go
+                        click HINTS ON/OFF to toggle bright green legal destination squares immediately. 
+                        The selected start square of the choosen piece remains cyan
+
+OFFER DRAW : offer your opponent the draw (AI will agree or decline it automatically, 
+             a human opponent has to click click "ok" or "cancel" on a pop-up window )
+             Clocks pause during answering. New (new game )or Undo (undo last move) clears the agreed draw offer and
+             undo the last move, but you have to click Resume to continue the game.
+             If the draw offer is declined the game continues automatically otherwise it's over !
+
+
+Music ("No Music" no music loaded, if music is loaded toggle by clicking "Music On" / "Music Off" ): 
+       "Music On" = background music is playing during the chess game 
+
+ADD MUSIC : add your background music for the chess game from your Tablet or Mobile 
+            before that the "Music" button above is labeled "No Music" 
+
+EXIT GAME : QUIT the game and CLOSE the window
+After using "Load Music" button you have to close the chess games file-browser additionally after you exit the game !
+
+
+
